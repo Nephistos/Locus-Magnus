@@ -1658,5 +1658,24 @@
     "lang": "en",
     "note": "Attributed; no verified source found.",
     "tags": []
+  },
+  {
+    "id": "q-0171",
+    "type": "quote",
+    "text": "Climb the mountain so you can see the world, not so the world can see you.",
+    "author": "David McCullough Jr.",
+    "source": "“You Are Not Special” commencement speech (2012)",
+    "lang": "en",
+    "tags": []
+  },
+  {
+    "id": "q-0172",
+    "type": "quote",
+    "text": "There is no way to peace. Peace is the way.",
+    "author": "A. J. Muste",
+    "source": null,
+    "lang": "en",
+    "note": "Often attributed to Gandhi or Thich Nhat Hanh, who quoted it.",
+    "tags": []
   }
 ]
