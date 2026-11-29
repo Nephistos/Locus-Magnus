@@ -1846,5 +1846,29 @@
     "author": null,
     "lang": "en",
     "tags": []
+  },
+  {
+    "id": "m-0235",
+    "type": "mantra",
+    "text": "Don’t believe everything you think.",
+    "author": null,
+    "lang": "en",
+    "tags": []
+  },
+  {
+    "id": "m-0236",
+    "type": "mantra",
+    "text": "The best skill you can develop is being in a good mood.",
+    "author": null,
+    "lang": "en",
+    "tags": []
+  },
+  {
+    "id": "m-0237",
+    "type": "mantra",
+    "text": "The opposite of anxiety is confidence, not calm. Calm soothes the symptoms; confidence treats the cause.",
+    "author": null,
+    "lang": "en",
+    "tags": []
   }
 ]
