@@ -1737,5 +1737,25 @@
     "lang": "en",
     "note": "The first agreement.",
     "tags": []
+  },
+    {
+    "id": "q-0182",
+    "type": "quote",
+    "text": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
+    "author": "Blaise Pascal",
+    "source": "Pensées",
+    "lang": "en",
+    "note": "Fragment 139, translated by W. F. Trotter (1910).",
+    "tags": []
+  },
+  {
+    "id": "q-0183",
+    "type": "quote",
+    "text": "Nothing is so insufferable to man as to be completely at rest, without passions, without business, without diversion, without study. He then feels his nothingness, his forlornness, his insufficiency, his dependence, his weakness, his emptiness.",
+    "author": "Blaise Pascal",
+    "source": "Pensées",
+    "lang": "en",
+    "note": "Fragment 131, translated by W. F. Trotter (1910).",
+    "tags": []
   }
 ]
