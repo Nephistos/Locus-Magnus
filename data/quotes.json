@@ -1697,5 +1697,45 @@
     "lang": "en",
     "note": "Attributed; no verified source found.",
     "tags": []
+  },
+  {
+    "id": "q-0175",
+    "type": "quote",
+    "text": "Woe, alas, to those who have loved only bodies, forms, appearances! Death will take everything from them. Try to love souls: you will find them again.",
+    "author": "Victor Hugo",
+    "source": null,
+    "lang": "en",
+    "note": "Translated from French; exact source not verified.",
+    "tags": []
+  },
+  {
+    "id": "q-0176",
+    "type": "quote",
+    "text": "The supreme happiness of life is the conviction that we are loved; loved for ourselves—say rather, loved in spite of ourselves.",
+    "author": "Victor Hugo",
+    "source": "Les Misérables",
+    "lang": "en",
+    "note": "Translated by Isabel F. Hapgood (1887).",
+    "tags": []
+  },
+  {
+    "id": "q-0177",
+    "type": "quote",
+    "text": "A complete man must be an artist, a warrior and a philosopher.",
+    "author": "Benvenuto Cellini",
+    "source": null,
+    "lang": "en",
+    "note": "Attributed; no verified source found.",
+    "tags": []
+  },
+  {
+    "id": "q-0178",
+    "type": "quote",
+    "text": "Don’t take anything personally. Don’t make assumptions. Be impeccable with your word. Always do your best.",
+    "author": "Don Miguel Ruiz",
+    "source": "The Four Agreements",
+    "lang": "en",
+    "note": "The first agreement.",
+    "tags": []
   }
 ]
